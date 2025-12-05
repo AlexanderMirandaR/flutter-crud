@@ -1,0 +1,17 @@
+# Node.js (Backend)
+node_modules/
+.env
+npm-debug.log
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.pub-cache/
+.pub/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
